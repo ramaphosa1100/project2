@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyrPro - Home | Inventory Management System</title>
+    <link rel="stylesheet" href="project.css">
+    <!-- Add Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <h1>📦 CyrPro</h1>
+                <p class="tagline">Inventory Management System</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html"><i class="fas fa-boxes"></i> Products</a></li>
+                    <li><a href="add-item.html"><i class="fas fa-plus-circle"></i> Add-item</a></li>
+                    <li><a href="contact.html"><i class="fas fa-user"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main content -->
+        <main>
+            <section class="hero">
+                <h2>Welcome to CyrPro Management</h2>
+                <p>Efficient inventory management system for your business</p>
+                
+                <!-- Rollover Image -->
+                <div class="rollover-container">
+                    <img src="dashboard.jpeg" alt="Dashboard Preview" class="rollover-img" 
+                         onmouseover="this.src='dashboard2.jpeg'"  
+                         onmouseout="this.src='dashboard.jpeg'">
+                </div>
+            </section>
+            
+            <!-- Table with invisible borders for layout -->
+            <section class="features">
+                <h3>Key Features</h3>
+                <table class="layout-table">
+                    <tr>
+                        <td>
+                            <i class="fas fa-sync-alt"></i>
+                            <h4>Real-time Tracking</h4>
+                            <p>Monitor inventory levels instantly</p>
+                        </td>
+                        <td>
+                            <i class="fas fa-bell"></i>
+                            <h4>Smart Notifications</h4>
+                            <p>Get notified when items run low</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <i class="fas fa-file-alt"></i>
+                            <h4>Detailed Reports</h4>
+                            <p>Generate comprehensive inventory reports</p>
+                        </td>
+                        <td>
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Analytics Dashboard</h4>
+                            <p>Visual insights into your inventory</p>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            
+            <!-- Absolute Link Example -->
+            <section class="resources">
+                <h3>External Resources</h3>
+                <p>Learn more about inventory management from 
+                   <a href="https://en.wikipedia.org/wiki/Inventory_management_software" 
+                      target="_blank">Wikipedia</a>.
+                </p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 CyrPro. All rights reserved.</p>
+            <!-- Absolute Links -->
+            <p class="social-links">
+                Follow us: 
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </p>
+        </footer>
+    </div>
+    
+    <!-- Mobile Tab Navigation (GAS Style) -->
+    <div class="mobile-nav-gas">
+        <a href="index.html" class="nav-tab active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="products.html" class="nav-tab">
+            <i class="fas fa-boxes"></i>
+            <span>Products</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="add-item.html" class="nav-tab">
+            <i class="fas fa-plus-circle"></i>
+            <span>Add Item</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="contact.html" class="nav-tab">
+            <i class="fas fa-user"></i>
+            <span>Contact</span>
+            <div class="active-indicator"></div>
+        </a>
+    </div>
+    
+    <script>
+        // Mobile tab activation
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop();
+            const tabs = document.querySelectorAll('.nav-tab');
+            
+            tabs.forEach(tab => {
+                const href = tab.getAttribute('href');
+                
+                // Remove active class from all
+                tab.classList.remove('active');
+                
+                // Set active based on current page
+                if ((currentPage === '' && href === 'index.html') ||
+                    (currentPage === href) ||
+                    (currentPage.includes(href.replace('.html', '')))) {
+                    tab.classList.add('active');
+                }
+            });
+            
+            // Also update desktop navigation active state
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                const href = link.getAttribute('href');
+                if ((currentPage === '' && href === 'index.html') ||
+                    (currentPage === href) ||
+                    (currentPage.includes(href.replace('.html', '')))) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

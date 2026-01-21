@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyrPro - Add Item | Add New Product</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>📦 CyrPro</h1>
+                <p class="tagline">Inventory Management System</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html"><i class="fas fa-boxes"></i> Products</a></li>
+                    <li><a href="add-item.html" class="active"><i class="fas fa-plus-circle"></i> Add-item</a></li>
+                    <li><a href="contact.html"><i class="fas fa-user"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Add New Inventory Item</h2>
+            
+            <!-- Form with required elements -->
+            <form action="#" method="POST" class="inventory-form">
+                <!-- Text Fields (at least 2) -->
+                <div class="form-group">
+                    <label for="productName">Product Name:</label>
+                    <input type="text" id="productName" name="productName" required 
+                           placeholder="Enter product name">
+                </div>
+
+                <div class="form-group">
+                    <label for="sku">SKU/Product Code:</label>
+                    <input type="text" id="sku" name="sku" required 
+                           placeholder="Enter SKU code">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description" rows="4"
+                              placeholder="Enter product description"></textarea>
+                </div>
+
+                <!-- Radio Buttons (at least 2) -->
+                <div class="form-group">
+                    <label>Product Type:</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="typePhysical" name="productType" value="physical" checked>
+                            <label for="typePhysical">Physical Product</label>
+                        </div>
+                        
+                        <div class="radio-option">
+                            <input type="radio" id="typeDigital" name="productType" value="digital">
+                            <label for="typeDigital">Digital Product</label>
+                        </div>
+                        
+                        <div class="radio-option">
+                            <input type="radio" id="typeService" name="productType" value="service">
+                            <label for="typeService">Service</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Checkboxes (at least 2) -->
+                <div class="form-group">
+                    <label>Features:</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="featureWarranty" name="features[]" value="warranty">
+                            <label for="featureWarranty">Includes Warranty</label>
+                        </div>
+                        
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="featureShipping" name="features[]" value="shipping">
+                            <label for="featureShipping">Free Shipping</label>
+                        </div>
+                        
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="featureBulk" name="features[]" value="bulk">
+                            <label for="featureBulk">Bulk Discount Available</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- More text fields -->
+                <div class="form-row">
+                    <div class="form-group half">
+                        <label for="price">Price ($):</label>
+                        <input type="number" id="price" name="price" step="0.01" min="0" required 
+                               placeholder="0.00">
+                    </div>
+
+                    <div class="form-group half">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" min="0" required 
+                               placeholder="0">
+                    </div>
+                </div>
+
+                <!-- Image with Box Model and Positioning -->
+                <div class="form-group">
+                    <h3>Product Image</h3>
+                    <div class="image-upload">
+                        <div class="image-box">
+                            <img src="images/placeholder.png" alt="Upload product image" id="productImage">
+                            <div class="upload-overlay">
+                                <span><i class="fas fa-cloud-upload-alt"></i> Click to upload</span>
+                            </div>
+                        </div>
+                        <input type="file" id="imageUpload" name="productImage" accept="image/*" 
+                               onchange="previewImage(event)" style="display: none;">
+                        <button type="button" class="upload-btn" onclick="document.getElementById('imageUpload').click()">
+                            <i class="fas fa-upload"></i> Choose Image
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-plus-circle"></i> Add to Inventory
+                    </button>
+                    <button type="reset" class="reset-btn">
+                        <i class="fas fa-redo"></i> Clear Form
+                    </button>
+                </div>
+            </form>
+        </main>
+
+       <footer>
+            <p>&copy; 2024 CyrPro. All rights reserved.</p>
+            <p class="contact-info">
+                📞 (233) 240080297 | 📧 morticyrli@gmail.com
+            </p>
+            <!-- Absolute Links -->
+            <p class="social-links">
+                Follow us: 
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Mobile Tab Navigation (GAS Style) -->
+    <div class="mobile-nav-gas">
+        <a href="index.html" class="nav-tab">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="products.html" class="nav-tab">
+            <i class="fas fa-boxes"></i>
+            <span>Products</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="add-item.html" class="nav-tab active">
+            <i class="fas fa-plus-circle"></i>
+            <span>Add Item</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="contact.html" class="nav-tab">
+            <i class="fas fa-user"></i>
+            <span>Contact</span>
+            <div class="active-indicator"></div>
+        </a>
+    </div>
+
+    <script>
+        function previewImage(event) {
+            const reader = new FileReader();
+            reader.onload = function(){
+                const output = document.getElementById('productImage');
+                output.src = reader.result;
+                output.style.opacity = '1';
+            };
+            reader.readAsDataURL(event.target.files[0]);
+        }
+        
+        // Mobile tab activation
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.nav-tab');
+            const currentPage = window.location.pathname.split('/').pop();
+            
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+                const href = tab.getAttribute('href');
+                
+                if ((currentPage === '' && href === 'index.html') ||
+                    (currentPage === href) ||
+                    (currentPage.includes(href.replace('.html', '')))) {
+                    tab.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

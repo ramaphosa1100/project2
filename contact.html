@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyrPro - Contact Us | Get in Touch</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>📦 CyrPro</h1>
+                <p class="tagline">Inventory Management System</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html"><i class="fas fa-boxes"></i> Products</a></li>
+                    <li><a href="add-item.html"><i class="fas fa-plus-circle"></i> Add-item</a></li>
+                    <li><a href="contact.html" class="active"><i class="fas fa-user"></i> Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Contact Us</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3><i class="fas fa-address-card"></i> Get in Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>(233) 240080297</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>morticyrli@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Tema Comm 25, Ghana</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon-Fri: 9AM - 5PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Absolute Link to Google Maps -->
+                    <div class="map-link">
+                        <a href="https://maps.google.com/?q=Tema+Comm+25+Ghana" target="_blank" class="map-btn">
+                            <i class="fas fa-map-marked-alt"></i> View on Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <form class="contact-form" action="#" method="POST">
+                    <h3><i class="fas fa-paper-plane"></i> Send Us a Message</h3>
+                    
+                    <div class="form-group">
+                        <label for="contactName"><i class="fas fa-user"></i> Your Name:</label>
+                        <input type="text" id="contactName" name="contactName" required 
+                               placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactEmail"><i class="fas fa-envelope"></i> Email Address:</label>
+                        <input type="email" id="contactEmail" name="contactEmail" required 
+                               placeholder="Enter your email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactSubject"><i class="fas fa-tag"></i> Subject:</label>
+                        <input type="text" id="contactSubject" name="contactSubject" required 
+                               placeholder="What is this regarding?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contactMessage"><i class="fas fa-comment-dots"></i> Message:</label>
+                        <textarea id="contactMessage" name="contactMessage" rows="6" required 
+                                  placeholder="Type your message here..."></textarea>
+                    </div>
+
+                    <!-- Radio buttons for inquiry type -->
+                    <div class="form-group">
+                        <label><i class="fas fa-question-circle"></i> Inquiry Type:</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="typeSupport" name="inquiryType" value="support" checked>
+                                <label for="typeSupport">Technical Support</label>
+                            </div>
+                            
+                            <div class="radio-option">
+                                <input type="radio" id="typeSales" name="inquiryType" value="sales">
+                                <label for="typeSales">Sales Inquiry</label>
+                            </div>
+                            
+                            <div class="radio-option">
+                                <input type="radio" id="typeOther" name="inquiryType" value="other">
+                                <label for="typeOther">Other</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Checkboxes for contact preferences -->
+                    <div class="form-group">
+                        <label><i class="fas fa-bell"></i> Contact Preferences:</label>
+                        <div class="checkbox-group">
+                            <div class="checkbox-option">
+                                <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                                <label for="newsletter">Subscribe to newsletter for updates</label>
+                            </div>
+                            
+                            <div class="checkbox-option">
+                                <input type="checkbox" id="callback" name="callback" value="yes">
+                                <label for="callback">Request a callback from our team</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <button type="reset" class="reset-btn">
+                            <i class="fas fa-redo"></i> Clear Form
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Quick Links Section -->
+            <div class="quick-links-section">
+                <h3><i class="fas fa-link"></i> Quick Links</h3>
+                <div class="quick-links-grid">
+                    <div class="quick-link-card">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>FAQ</h4>
+                        <p>Find answers to common questions</p>
+                        <a href="faq.html" class="link-btn">View FAQ</a>
+                    </div>
+                    
+                    <div class="quick-link-card">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <h4>Low Stock Items</h4>
+                        <p>View products that need restocking</p>
+                        <a href="products.html#low-stock" class="link-btn">View Items</a>
+                    </div>
+                    
+                    <div class="quick-link-card">
+                        <i class="fas fa-plus-circle"></i>
+                        <h4>Add New Item</h4>
+                        <p>Add new products to inventory</p>
+                        <a href="add-item.html" class="link-btn">Go to Add Item</a>
+                    </div>
+                    
+                    <div class="quick-link-card">
+                        <i class="fas fa-home"></i>
+                        <h4>Back to Home</h4>
+                        <p>Return to the main dashboard</p>
+                        <a href="index.html" class="link-btn">Go Home</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Social Media Section -->
+            <div class="social-section">
+                <h3><i class="fas fa-share-alt"></i> Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" class="social-icon facebook">
+                        <i class="fab fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon twitter">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon linkedin">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://whatsapp.com" target="_blank" class="social-icon whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 CyrPro. All rights reserved.</p>
+            <p class="contact-info">
+                📞 (233) 240080297 | 📧 morticyrli@gmail.com | 📍 Tema Comm 25, Ghana
+            </p>
+            <!-- Absolute Links -->
+            <p class="social-links">
+                Follow us: 
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Mobile Tab Navigation (GAS Style) -->
+    <div class="mobile-nav-gas">
+        <a href="index.html" class="nav-tab">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="products.html" class="nav-tab">
+            <i class="fas fa-boxes"></i>
+            <span>Products</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="add-item.html" class="nav-tab">
+            <i class="fas fa-plus-circle"></i>
+            <span>Add Item</span>
+            <div class="active-indicator"></div>
+        </a>
+        
+        <a href="contact.html" class="nav-tab active">
+            <i class="fas fa-user"></i>
+            <span>Contact</span>
+            <div class="active-indicator"></div>
+        </a>
+    </div>
+
+    <script>
+        // Mobile tab activation
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.nav-tab');
+            const currentPage = window.location.pathname.split('/').pop();
+            
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+                const href = tab.getAttribute('href');
+                
+                if ((currentPage === '' && href === 'index.html') ||
+                    (currentPage === href) ||
+                    (currentPage.includes(href.replace('.html', '')))) {
+                    tab.classList.add('active');
+                }
+            });
+            
+            // Form submission handler
+            const contactForm = document.querySelector('.contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form values
+                    const name = document.getElementById('contactName').value;
+                    const email = document.getElementById('contactEmail').value;
+                    
+                    // Show success message
+                    alert(`Thank you ${name}! Your message has been sent successfully. We'll respond to ${email} shortly.`);
+                    
+                    // Reset form
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
